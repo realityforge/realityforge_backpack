@@ -2,7 +2,6 @@ Belt.scope('realityforge') do |o|
   # Tools for new Game Push
   o.project('GameEngineNG', :description => 'Experimental game engine.', :tags => %w(default_branch=main protect=main zim=no private issues))
   o.project('WorldBuilder', :description => 'Build connected fictional worlds with consistent timelines.', :tags => %w(default_branch=main protect=main zim=no private issues))
-  o.project('WorldDesign', :description => 'A project to track the world design.', :tags => %w(default_branch=main zim=no private projects issues))
   o.project('SymbolGenerator', :description => 'A procedural Glyph Symbol generator.', :tags => %w(default_branch=main protect=main zim=no private issues))
   o.project('StateReplicationEngine', :description => 'A real-time state replication engine for client/server applications.', :tags => %w(default_branch=main protect=main zim=no private issues))
   o.project('OcclusionCulling', :description => 'Occlusion culling research', :tags => %w(default_branch=main protect=main zim=no private issues))
@@ -67,6 +66,9 @@ Belt.scope('realityforge') do |o|
   o.project('j2cl', :description => 'Java to closure style javascript transpiler', :tags => %w(external patcher))
 
   o.project('ai-session-warehouse', :description => 'A store of AI sessions for future analysis', :tags => %w(default_branch=main zim=no private))
+
+  # Archived. A very interesting approach but primarily a tool to learn AI. Abandoned for now.
+  o.project('WorldDesign', :description => 'A project to track the world design.', :tags => %w(default_branch=main private historic))
 
   # Archived. Should be recreated for j2cl?
   o.project('grim', :description => 'Ensure dead code is eliminated', :tags => %w(historic))
