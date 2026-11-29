@@ -1,4 +1,14 @@
 Belt.scope('realityforge-experiments') do |o|
+  o.project('hdce-group-mirror-agent', :description => 'Daily local mirroring of the HDCE GitLab repositories.', :tags => %w(default_branch=main zim=no private))
+  o.project('gitlab-profile', :description => 'Private mirror of https://gitlab.com/hdce-group/gitlab-profile.', :tags => %w(default_branch=main external zim=no private))
+  o.project('hyperdash-client-patches', :description => 'Private mirror of https://gitlab.com/hdce-group/hyperdash-client-patches.', :tags => %w(default_branch=main external zim=no private))
+  o.project('hyperdash-docker', :description => 'Private mirror of https://gitlab.com/hdce-group/hyperdash-docker.', :tags => %w(default_branch=main external zim=no private))
+  o.project('hyperdash-launcher', :description => 'Private mirror of https://gitlab.com/hdce-group/hyperdash-launcher.', :tags => %w(default_branch=main external zim=no private))
+  o.project('hyperdash-pterodactyl', :description => 'Private mirror of https://gitlab.com/hdce-group/hyperdash-pterodactyl.', :tags => %w(default_branch=main external zim=no private))
+  o.project('hyperdash-quest-launcher', :description => 'Private mirror of https://gitlab.com/hdce-group/hyperdash-quest-launcher.', :tags => %w(default_branch=main external zim=no private))
+  o.project('hyperdash-server', :description => 'Private mirror of https://gitlab.com/hdce-group/hyperdash-server.', :tags => %w(default_branch=main external zim=no private))
+  o.project('hyperdash-server-patch', :description => 'Private mirror of https://gitlab.com/hdce-group/hyperdash-server-patch.', :tags => %w(default_branch=main external zim=no private))
+
   o.project('recastnavigation', :description => 'Navigation-mesh Toolset for Games', :tags => %w(external zim=no historic))
   o.project('htn_planner', :description => 'Ahead-of-time compiled HTN planner and C++ SDK for game AI.', :tags => %w(default_branch=main external zim=no historic))
 
