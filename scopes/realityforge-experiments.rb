@@ -1,4 +1,6 @@
 Belt.scope('realityforge-experiments') do |o|
+  o.project('rift-runner', :description => 'A Three.js anti-gravity combat racer with drifting, aerial stunts, and an adaptive synth score.', :tags => %w(default_branch=main homepage=https://realityforge-experiments.github.io/rift-runner/ zim=no issues))
+
   o.project('hdce-group-mirror-agent', :description => 'Daily local mirroring of the HDCE GitLab repositories.', :tags => %w(default_branch=main zim=no private))
   o.project('gitlab-profile', :description => 'Private mirror of https://gitlab.com/hdce-group/gitlab-profile.', :tags => %w(default_branch=main external zim=no private))
   o.project('hyperdash-client-patches', :description => 'Private mirror of https://gitlab.com/hdce-group/hyperdash-client-patches.', :tags => %w(default_branch=main external zim=no private))
